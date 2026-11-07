@@ -49,6 +49,21 @@ Projeto educacional de análise de dados utilizando **Python, Pandas e Matplotli
 
 🔗 [Conhecer o projeto iFome](https://github.com/RodrigoCezarTech/analise-dados-ifome)
 
+### 🚜 Tractor Telemetry System — Simulação de Sistema Embarcado
+
+Protótipo de software desenvolvido em **C++17**, voltado à simulação de telemetria de tratores agrícolas, utilizando arquitetura orientada a sistemas embarcados.
+
+**Principais características:**
+- Máquina de Estados Finitos (FSM) com estados Idle, Operating e Alert
+- Detecção de condições anormais por meio de parâmetros simulados do motor
+- Emulação de comunicação CAN para processamento de comandos
+- Testes unitários automatizados com GoogleTest
+- Compilação e organização do projeto utilizando CMake
+
+**Tecnologias:** C++17 · FSM · CAN Bus · GoogleTest · CMake
+
+🔗 [Conhecer o Tractor Telemetry System](https://github.com/RodrigoCezarTech/tractor-telemetry-cpp)
+
 ## 🎯 Interesses profissionais
 
 Desenvolvimento de software, análise de dados, automação e aplicações de inteligência artificial.
