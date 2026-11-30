@@ -1,3 +1,10 @@
+<p align="center">
+  <img
+    src="assets/rodrigo-futuristic-banner.gif"
+    width="100%"
+    alt="Rodrigo Cezar Amaral - Futuristic Technology"
+  />
+</p>
 # 👨‍💻 Rodrigo Cezar Amaral
 
 ### Engenheiro de Computação | Desenvolvedor de Software | Data Analytics | Inteligência Artificial
