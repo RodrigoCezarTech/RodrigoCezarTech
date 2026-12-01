@@ -1,17 +1,6 @@
-<p align="center">
-  <img
-    src="assets/rodrigo-futuristic-banner.gif"
-    width="100%"
-    alt="Rodrigo Cezar Amaral - Futuristic Technology"
-  />
-</p>
-# 👨‍💻 Rodrigo Cezar Amaral
+# Rodrigo Cezar Amaral
 
 ### Engenheiro de Computação | Desenvolvedor de Software | Data Analytics | Inteligência Artificial
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Transformando+ideias+em+solu%C3%A7%C3%B5es+reais;Software+Development+%7C+Data+%7C+AI;Building+technology+that+makes+a+difference" alt="Typing SVG" />
-</p>
 
 <p align="center">
   <a href="https://github.com/RodrigoCezarTech">
@@ -24,7 +13,7 @@
 
 ---
 
-## 🚀 Sobre mim
+## Sobre mim
 
 Sou **Engenheiro de Computação**, com pós-graduação em **Ciência de Dados e Inteligência Artificial** e formação em andamento em **Segurança e Defesa Cibernética**.
 
@@ -36,15 +25,15 @@ Atualmente, estou ampliando minhas competências em **Análise de Dados por meio
 
 Acredito que a tecnologia deve ir além do código: precisa resolver problemas, otimizar processos, gerar conhecimento e produzir resultados concretos.
 
-### 🎯 Minha missão
+### Minha missão
 
 > Desenvolver soluções tecnológicas inteligentes, conectando engenharia, dados e inovação para transformar desafios reais em oportunidades.
 
 ---
 
-## 🛠️ Tecnologias e competências
+## Tecnologias e competências
 
-### 💻 Linguagens de programação
+### Linguagens de programação
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,cpp,c,kotlin,dart,js" />
@@ -57,7 +46,7 @@ Acredito que a tecnologia deve ir além do código: precisa resolver problemas, 
 - Dart
 - SQL
 
-### 📊 Dados e Inteligência Artificial
+### Dados e Inteligência Artificial
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,mysql,postgres" />
@@ -72,7 +61,7 @@ Acredito que a tecnologia deve ir além do código: precisa resolver problemas, 
 - Fundamentos de Inteligência Artificial
 - Machine Learning
 
-### 📱 Desenvolvimento de software
+### Desenvolvimento de software
 
 <p>
   <img src="https://skillicons.dev/icons?i=androidstudio,flutter,spring,react,html,css" />
@@ -88,7 +77,7 @@ Acredito que a tecnologia deve ir além do código: precisa resolver problemas, 
 - Testes automatizados
 - Desenvolvimento de aplicações responsivas
 
-### ⚙️ Infraestrutura e ferramentas
+### Infraestrutura e ferramentas
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,cmake,vscode,idea" />
@@ -106,11 +95,11 @@ Acredito que a tecnologia deve ir além do código: precisa resolver problemas, 
 
 ---
 
-## 🌟 Projetos em destaque
+## Projetos em destaque
 
 Projetos desenvolvidos com foco em aplicações práticas, engenharia de software, análise de dados e resolução de problemas reais.
 
-### 🚑 1. StartRescue — Simulador de Triagem START
+### 1. StartRescue — Simulador de Triagem START
 
 <p>
   <img src="https://img.shields.io/badge/Android-Mobile-3DDC84?style=flat-square&logo=android" />
@@ -132,11 +121,11 @@ Aplicativo voltado ao treinamento educacional de profissionais e estudantes de a
 
 **Tecnologias:** Kotlin, Jetpack Compose, Flutter, Dart, Material Design.
 
-🔗 [Acessar repositório StartRescue](https://github.com/RodrigoCezarTech/StartRescue)
+[Acessar repositório StartRescue](https://github.com/RodrigoCezarTech/StartRescue)
 
 ---
 
-### 📊 2. iFome Delivery — Data Analytics
+### 2. iFome Delivery — Data Analytics
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -157,11 +146,11 @@ Projeto de análise de dados de uma empresa fictícia de delivery, explorando in
 
 **Tecnologias:** Python, Pandas, Matplotlib e Jupyter Notebook.
 
-🔗 [Acessar projeto iFome](https://github.com/RodrigoCezarTech/analise-dados-ifome)
+[Acessar projeto iFome](https://github.com/RodrigoCezarTech/analise-dados-ifome)
 
 ---
 
-### 🚜 3. Tractor Telemetry System — C++ Embedded Simulation
+### 3. Tractor Telemetry System — C++ Embedded Simulation
 
 <p>
   <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus" />
@@ -183,11 +172,11 @@ Simulação de um sistema de telemetria agrícola utilizando C++17, com arquitet
 
 **Tecnologias:** C++17, FSM, CAN Bus, GoogleTest e CMake.
 
-🔗 [Acessar Tractor Telemetry](https://github.com/RodrigoCezarTech/tractor-telemetry-cpp)
+[Acessar Tractor Telemetry](https://github.com/RodrigoCezarTech/tractor-telemetry-cpp)
 
 ---
 
-## 🧠 Áreas de interesse e desenvolvimento
+## Áreas de interesse e desenvolvimento
 
 - Engenharia de Software.
 - Inteligência Artificial e Machine Learning.
@@ -202,7 +191,7 @@ Simulação de um sistema de telemetria agrícola utilizando C++17, com arquitet
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <p align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RodrigoCezarTech&theme=github_dark" alt="GitHub Profile Details" />
@@ -220,16 +209,16 @@ Simulação de um sistema de telemetria agrícola utilizando C++17, com arquitet
 
 ---
 
-## 🎓 Formação acadêmica
+## Formação acadêmica
 
-- 🎓 Engenharia da Computação.
-- 🎓 Pós-graduação em Ciência de Dados e Inteligência Artificial.
-- 📚 Pós-graduação em Segurança e Defesa Cibernética — em andamento.
-- 📊 Formação complementar em Análise de Dados — Generation Brasil.
+- Engenharia da Computação.
+- Pós-graduação em Ciência de Dados e Inteligência Artificial.
+- Pós-graduação em Segurança e Defesa Cibernética — em andamento.
+- Formação complementar em Análise de Dados — Generation Brasil.
 
 ---
 
-## 🌎 Vamos nos conectar?
+## Vamos nos conectar?
 
 Estou aberto a oportunidades profissionais, projetos colaborativos, desafios tecnológicos e conexões nas áreas de desenvolvimento de software, dados, inteligência artificial e automação.
 
@@ -243,7 +232,7 @@ Estou aberto a oportunidades profissionais, projetos colaborativos, desafios tec
 </p>
 
 <p align="center">
-  <b>💡 Tecnologia, conhecimento e inovação para transformar ideias em realidade.</b>
+  <b>Tecnologia, conhecimento e inovação para transformar ideias em realidade.</b>
 </p>
 
 <p align="center">
@@ -251,7 +240,3 @@ Estou aberto a oportunidades profissionais, projetos colaborativos, desafios tec
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:7F52FF&height=100&section=footer" width="100%" />
-</p>
