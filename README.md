@@ -3,12 +3,8 @@
 ### Engenheiro de Computação | Desenvolvedor de Software | Data Analytics | Inteligência Artificial
 
 <p align="center">
-  <a href="https://github.com/RodrigoCezarTech">
-    <img src="https://img.shields.io/badge/GitHub-RodrigoCezarTech-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://linkedin.com/in/rodrigocezaramaral">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
+  <a href="https://github.com/RodrigoCezarTech"><img src="https://img.shields.io/badge/GitHub-RodrigoCezarTech-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://linkedin.com/in/rodrigocezaramaral"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
 </p>
 
 ---
@@ -223,12 +219,8 @@ Simulação de um sistema de telemetria agrícola utilizando C++17, com arquitet
 Estou aberto a oportunidades profissionais, projetos colaborativos, desafios tecnológicos e conexões nas áreas de desenvolvimento de software, dados, inteligência artificial e automação.
 
 <p align="center">
-  <a href="https://linkedin.com/in/rodrigocezaramaral">
-    <img src="https://img.shields.io/badge/LinkedIn-Rodrigo%20Cezar%20Amaral-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/RodrigoCezarTech">
-    <img src="https://img.shields.io/badge/GitHub-RodrigoCezarTech-181717?style=for-the-badge&logo=github" />
-  </a>
+  <a href="https://linkedin.com/in/rodrigocezaramaral"><img src="https://img.shields.io/badge/LinkedIn-Rodrigo%20Cezar%20Amaral-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://github.com/RodrigoCezarTech"><img src="https://img.shields.io/badge/GitHub-RodrigoCezarTech-181717?style=for-the-badge&logo=github" /></a>
 </p>
 
 <p align="center">
